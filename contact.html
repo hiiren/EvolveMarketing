@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Evolve Marketing | Book a GTM Strategy Call</title>
+<meta name="description" content="Book a 30-minute GTM strategy call with Evolve Marketing. Tell us your markets and revenue goals — we'll come back with a point of view.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 22l6-7 4 4 5-8' stroke='%23fff' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="Evolve Marketing home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563EB"/><path d="M9 22l6-7 4 4 5-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11" r="2.2" fill="#EA580C"/></svg>
+      evolve<em>.</em>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="markets.html">Markets</a></li>
+        <li><a href="case-studies.html">Case Studies</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <a href="contact.html" class="btn btn--accent">Book a GTM Call</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="markets.html">Markets</a>
+  <a href="case-studies.html">Case Studies</a>
+  <a href="about.html">About</a>
+  <a href="contact.html" class="btn btn--accent">Book a GTM Call</a>
+</nav>
+
+<main>
+
+<section class="page-hero">
+  <div class="container page-hero__inner">
+    <span class="eyebrow reveal">Get started</span>
+    <h1 class="reveal d1">Book your <span class="grad-text">GTM strategy call.</span></h1>
+    <p class="reveal d2">Thirty minutes. Tell us your markets and revenue goals — we'll bring a point of view, not a brochure.</p>
+  </div>
+</section>
+
+<section class="container grid grid--2" style="gap: clamp(2rem, 5vw, 4rem); align-items:start; padding-bottom: clamp(3rem, 6vw, 5rem);">
+
+  <form class="card reveal" id="contactForm" novalidate style="padding: clamp(1.75rem, 3.5vw, 2.75rem);">
+    <h2 style="margin-bottom: .5rem;">Tell us about your growth goals</h2>
+    <p style="color:var(--muted-fg); margin-bottom: 2rem; font-size:.95rem;">Fields marked <span style="color:var(--accent)">*</span> are required.</p>
+    <div class="form-grid">
+      <div class="field">
+        <label for="name">Full name <span>*</span></label>
+        <input class="input" type="text" id="name" name="name" autocomplete="name" required placeholder="Jane Founder">
+      </div>
+      <div class="field">
+        <label for="email">Work email <span>*</span></label>
+        <input class="input" type="email" id="email" name="email" autocomplete="email" required placeholder="jane@yoursaas.com">
+      </div>
+      <div class="field">
+        <label for="company">Company</label>
+        <input class="input" type="text" id="company" name="company" autocomplete="organization" placeholder="YourSaaS Inc.">
+      </div>
+      <div class="field">
+        <label for="website">Website</label>
+        <input class="input" type="url" id="website" name="website" placeholder="https://yoursaas.com">
+      </div>
+      <div class="field field--full">
+        <label for="markets">Target markets</label>
+        <select class="select" id="markets" name="markets">
+          <option value="">Select a market…</option>
+          <option>India</option>
+          <option>United States / Canada</option>
+          <option>Europe (UK &amp; EU)</option>
+          <option>Gulf / Middle East</option>
+          <option>Multiple regions</option>
+        </select>
+      </div>
+      <div class="field field--full">
+        <label for="budget">Monthly marketing budget range</label>
+        <select class="select" id="budget" name="budget">
+          <option value="">Select a range…</option>
+          <option>Under $5K</option>
+          <option>$5K – $15K</option>
+          <option>$15K – $40K</option>
+          <option>$40K+</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field field--full">
+        <label for="message">What are you trying to achieve? <span>*</span></label>
+        <textarea class="textarea" id="message" name="message" required placeholder="e.g. We're expanding from India into the Gulf and need enterprise pipeline within two quarters…"></textarea>
+      </div>
+    </div>
+    <button type="submit" class="btn btn--accent btn--lg" style="margin-top:1.75rem; width:100%;">Request My Strategy Call</button>
+    <p class="form-status" id="formStatus" role="status"></p>
+  </form>
+
+  <aside style="display:grid; gap:1.5rem;">
+    <article class="card reveal d1">
+      <h3 class="card__title">What happens next</h3>
+      <ul class="svc-list" style="margin-top:1rem;">
+        <li>We reply within one business day with call slots.</li>
+        <li>You get a short prep note so the call isn't cold.</li>
+        <li>After the call: a written point-of-view in 48 hours.</li>
+      </ul>
+    </article>
+    <article class="card card--accent reveal d2">
+      <h3 class="card__title">Prefer direct?</h3>
+      <p class="card__text" style="margin-top:.5rem;">
+        Email <a href="mailto:info@evolvemarketing.com" style="color:var(--primary); font-weight:700;">info@evolvemarketing.com</a><br>
+        or call <a href="tel:+919819434834" style="color:var(--primary); font-weight:700;">+91 98194 34834</a>
+      </p>
+    </article>
+    <article class="card reveal d3">
+      <h3 class="card__title">Where we operate</h3>
+      <div class="pills" style="margin-top:.9rem;">
+        <span class="pill">Bengaluru · IST</span>
+        <span class="pill">Dubai · GST</span>
+        <span class="pill">London · CET</span>
+        <span class="pill">Austin · EST</span>
+      </div>
+    </article>
+  </aside>
+
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="logo">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563EB"/><path d="M9 22l6-7 4 4 5-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11" r="2.2" fill="#EA580C"/></svg>
+        evolve<em style="color:#60A5FA">.</em>
+      </a>
+      <p class="footer__about">The B2B SaaS growth agency for companies that measure marketing in pipeline, not impressions. Operating across India, the US, Europe and the Gulf.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#gtm">GTM Strategy</a></li>
+        <li><a href="services.html#performance">Performance Marketing</a></li>
+        <li><a href="services.html#leadgen">Lead Generation</a></li>
+        <li><a href="services.html#pipeline">Sales Pipeline Creation</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="case-studies.html">Case Studies</a></li>
+        <li><a href="markets.html">Global Markets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:info@evolvemarketing.com">info@evolvemarketing.com</a></li>
+        <li><a href="tel:+919819434834">+91 98194 34834</a></li>
+        <li>Bengaluru · Dubai · London · Austin</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <span>&copy; 2026 Evolve Marketing. All rights reserved.</span>
+    <span>Built for serious B2B SaaS growth.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

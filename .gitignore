@@ -1,0 +1,10 @@
+﻿# cPanel backup: contains server secrets (SSL/domain keys, passwords) — NEVER publish
+backup-11.13.2025_06-58-51_evolvedigitalco/
+
+# old-site working material (originals stay local)
+assets-from-old-site/
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+*.tmp
